@@ -1,0 +1,352 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="ALL" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="847bc3ea-3ff3-4e15-af7a-cc6343c87a5b" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/TeamTaskManagementSystem.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-utils/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-utils/src/main/java/com/example/common/AuthHeaderFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-utils/src/main/java/com/example/common/DBConnectionProvider.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/common-utils/src/main/java/com/example/common/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/security-service/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/security-service/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/security-service/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/security-service/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/security-service/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/security-service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/security-service/src/main/java/com/example/security_service/SecurityServiceApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/security-service/src/main/java/com/example/security_service/controller/ApiGateWayController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/security-service/src/main/java/com/example/security_service/controller/AuthController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/security-service/src/main/java/com/example/security_service/dto/CustomUserDetails.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/security-service/src/main/java/com/example/security_service/dto/UserDto.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/security-service/src/main/java/com/example/security_service/security/JwtRequestFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/security-service/src/main/java/com/example/security_service/security/JwtUtil.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/security-service/src/main/java/com/example/security_service/security/RestTemplateConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/security-service/src/main/java/com/example/security_service/security/SecurityConfig.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/security-service/src/main/java/com/example/security_service/service/UserDetailsServiceImpl.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/security-service/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/security-service/src/test/java/com/example/security_service/SecurityServiceApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/task-service/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/task-service/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/task-service/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/task-service/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/task-service/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/task-service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/task-service/src/main/java/com/example/task_service/TaskServiceApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/task-service/src/main/java/com/example/task_service/controller/TaskController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/task-service/src/main/java/com/example/task_service/model/Task.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/task-service/src/main/java/com/example/task_service/model/TaskStatus.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/task-service/src/main/java/com/example/task_service/service/TaskService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/task-service/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/task-service/src/test/java/com/example/task_service/TaskServiceApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/teams-service/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/teams-service/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/teams-service/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/teams-service/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/teams-service/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/teams-service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/teams-service/src/main/java/com/example/teams_service/TeamsServiceApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/teams-service/src/main/java/com/example/teams_service/controller/TeamController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/teams-service/src/main/java/com/example/teams_service/model/Team.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/teams-service/src/main/java/com/example/teams_service/service/TeamService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/teams-service/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/teams-service/src/test/java/com/example/teams_service/TeamsServiceApplicationTests.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/user-service/.gitattributes" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/user-service/.gitignore" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/user-service/.mvn/wrapper/maven-wrapper.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/user-service/mvnw" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/user-service/mvnw.cmd" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/user-service/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/user-service/src/main/java/com/example/user_service/UserServiceApplication.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/user-service/src/main/java/com/example/user_service/controller/UserController.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/user-service/src/main/java/com/example/user_service/model/User.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/user-service/src/main/java/com/example/user_service/service/UserService.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/services/user-service/src/main/resources/application.properties" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/Main.java" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Enum" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="importingSettings">
+      <MavenImportingSettings>
+        <option name="downloadSourcesAutomatically" value="true" />
+        <option name="workspaceImportForciblyTurnedOn" value="true" />
+      </MavenImportingSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 2
+}</component>
+  <component name="ProjectId" id="30xMHjgtagBh49uovBnJLdxTccS" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "Application.SecurityServiceApplication.executor": "Debug",
+    "Application.TaskServiceApplication.executor": "Debug",
+    "Application.TeamsServiceApplication.executor": "Debug",
+    "Application.UserServiceApplication (1).executor": "Run",
+    "Application.UserServiceApplication.executor": "Debug",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "git-widget-placeholder": "master",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "E:/tools/Workspace_Intelli/TeamTaskManagementSystem/services/task-service/src/main/java/com/example/task_service",
+    "onboarding.tips.debug.path": "E:/tools/Workspace_Intelli/TeamTaskManagementSystem/common-utils/src/main/java/com/example/Main.java",
+    "project.structure.last.edited": "SDKs",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.build.tools.auto.reload": "ALL",
+    "settings.editor.selected.configurable": "build.tools"
+  }
+}]]></component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\tools\Workspace_Intelli\TeamTaskManagementSystem\services\task-service\src\main\java\com\example\task_service" />
+      <recent name="E:\tools\Workspace_Intelli\TeamTaskManagementSystem\services" />
+      <recent name="E:\tools\Workspace_Intelli\TeamTaskManagementSystem\services\teams-service\src\main\java\com\example\teams_service" />
+    </key>
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="E:\tools\Workspace_Intelli\TeamTaskManagementSystem\services" />
+    </key>
+    <key name="CopyClassDialog.RECENTS_KEY">
+      <recent name="com.example.common" />
+      <recent name="com.example.security_service.dto" />
+      <recent name="com.example.task_service.config" />
+      <recent name="com.example.teams_service.config" />
+    </key>
+  </component>
+  <component name="RunManager" selected="Application.TeamsServiceApplication">
+    <configuration name="SecurityServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.example.security_service.SecurityServiceApplication" />
+      <module name="security-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.security_service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TaskServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.example.task_service.TaskServiceApplication" />
+      <module name="task-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.task_service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TeamsServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.example.teams_service.TeamsServiceApplication" />
+      <module name="teams-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.teams_service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UserServiceApplication (1)" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.example.user_service.UserServiceApplication" />
+      <module name="user-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.user_service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="UserServiceApplication" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.example.user_service.UserServiceApplication" />
+      <module name="user-service" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.example.user_service.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Application.TeamsServiceApplication" />
+        <item itemvalue="Application.TaskServiceApplication" />
+        <item itemvalue="Application.UserServiceApplication" />
+        <item itemvalue="Application.SecurityServiceApplication" />
+        <item itemvalue="Application.UserServiceApplication (1)" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="847bc3ea-3ff3-4e15-af7a-cc6343c87a5b" name="Changes" comment="" />
+      <created>1754564686651</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1754564686651</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/src/Main.java</url>
+          <line>11</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/user-service/src/main/java/com/example/user_service/service/UserService.java</url>
+          <line>25</line>
+          <option name="timeStamp" value="11" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/teams-service/src/main/java/com/example/teams_service/controller/TeamController.java</url>
+          <line>21</line>
+          <option name="timeStamp" value="29" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/teams-service/src/main/java/com/example/teams_service/service/TeamService.java</url>
+          <line>23</line>
+          <option name="timeStamp" value="32" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/teams-service/src/main/java/com/example/teams_service/config/SecurityConfig.java</url>
+          <line>15</line>
+          <option name="timeStamp" value="33" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/security-service/src/main/java/com/example/security_service/controller/AuthController.java</url>
+          <line>27</line>
+          <option name="timeStamp" value="41" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/teams-service/src/main/java/com/example/teams_service/service/TeamService.java</url>
+          <line>52</line>
+          <option name="timeStamp" value="47" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/task-service/src/main/java/com/example/task_service/controller/TaskController.java</url>
+          <line>23</line>
+          <option name="timeStamp" value="48" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/task-service/src/main/java/com/example/task_service/service/TaskService.java</url>
+          <line>24</line>
+          <option name="timeStamp" value="49" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/user-service/src/main/java/com/example/user_service/controller/UserController.java</url>
+          <line>49</line>
+          <option name="timeStamp" value="57" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/teams-service/src/main/java/com/example/teams_service/controller/TeamController.java</url>
+          <line>30</line>
+          <option name="timeStamp" value="62" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/user-service/src/main/java/com/example/user_service/controller/UserController.java</url>
+          <line>21</line>
+          <option name="timeStamp" value="64" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/common-utils/src/main/java/com/example/Main.java</url>
+          <line>13</line>
+          <option name="timeStamp" value="72" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/security-service/src/main/java/com/example/security_service/controller/AuthController.java</url>
+          <line>31</line>
+          <option name="timeStamp" value="73" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/security-service/src/main/java/com/example/security_service/controller/AuthController.java</url>
+          <line>28</line>
+          <option name="timeStamp" value="76" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/user-service/src/main/java/com/example/user_service/controller/UserController.java</url>
+          <line>27</line>
+          <option name="timeStamp" value="80" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/user-service/src/main/java/com/example/user_service/controller/UserController.java</url>
+          <line>35</line>
+          <option name="timeStamp" value="81" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/user-service/src/main/java/com/example/user_service/controller/UserController.java</url>
+          <line>26</line>
+          <option name="timeStamp" value="82" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/security-service/src/main/java/com/example/security_service/controller/ApiGateWayController.java</url>
+          <line>55</line>
+          <option name="timeStamp" value="84" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/security-service/src/main/java/com/example/security_service/controller/ApiGateWayController.java</url>
+          <line>35</line>
+          <option name="timeStamp" value="85" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/services/security-service/src/main/java/com/example/security_service/service/UserDetailsServiceImpl.java</url>
+          <line>23</line>
+          <option name="timeStamp" value="86" />
+        </line-breakpoint>
+        <line-breakpoint enabled="true" type="java-line">
+          <url>file://$PROJECT_DIR$/common-utils/src/main/java/com/example/common/AuthHeaderFilter.java</url>
+          <line>24</line>
+          <option name="timeStamp" value="89" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+    <watches-manager>
+      <configuration name="Application">
+        <watch expression="username" />
+      </configuration>
+    </watches-manager>
+  </component>
+</project>
